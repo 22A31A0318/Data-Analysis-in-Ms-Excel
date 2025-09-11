@@ -3,3 +3,11 @@ This repository contains an interactive Excel dashboard I created to visualize a
 
 # Data Set Used 
 - <a href="https://github.com/22A31A0318/Data-Analysis-in-Ms-Excel/blob/main/Vrinda%20Store%20Data%20Analysis%202.xlsx">Data
+
+# Qustions (KPI's)
+- Orders Vs Sales In The Different Months Of 2025
+- Total Sales By Men And Women 
+- Size Preferences By Men And Women
+- Total Sales by top 5 States
+- Order Satus
+- Popular Channels

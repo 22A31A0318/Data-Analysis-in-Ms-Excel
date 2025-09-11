@@ -11,3 +11,5 @@ This repository contains an interactive Excel dashboard I created to visualize a
 - Total Sales by top 5 States
 - Order Satus
 - Popular Channels
+
+- < href="https://github.com/22A31A0318/Data-Analysis-in-Ms-Excel/blob/main/Vrinda%20Store%20Report.png" Data Report
